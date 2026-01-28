@@ -1,0 +1,18 @@
+
+{
+  "name": "LOLVERSE - Chaos & Fun",
+  "short_name": "LOLVERSE",
+  "description": "The social universe for jokes, chaos, and pure fun.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#f472b6",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3661/3661557.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
